@@ -1,0 +1,4 @@
+interface:
+  display_name: "Paper Rebuttal"
+  short_description: "Academic rebuttal workflow assistant"
+  default_prompt: "Use $paper-rebuttal in human-in-the-loop checkpoint mode. Write separate Chinese logs for preparatory stages, stop at human-feedback-revisions before final writing or edits, put feedback-driven content changes into versioned affected stage logs, and use human-feedback logs only as change ledgers."
